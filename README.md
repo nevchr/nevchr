@@ -6,6 +6,8 @@ I'm looking for **Summer 2027 software engineering and data engineering co-ops**
 
 ## Selected projects
 
+- **[JobQueue](https://github.com/nevchr/JobQueue)** · *Python, FastAPI, PostgreSQL, Docker*  
+  Built a background ZIP export queue that recovers jobs after a worker crashes. The [crash demo](https://github.com/nevchr/JobQueue#run-the-crash-demo) shows a second worker picking up the same job and publishing the ZIP without letting the expired attempt overwrite it.
 - **[NYC Taxi Pipeline](https://github.com/nevchr/nyc-taxi-pipeline)** · *Python, SQL, DuckDB*  
   Loaded 9.55 million NYC taxi trips into hourly pickup-zone summaries. The demo rebuilds February without double-counting trips or changing January and March.
 - **[Bike Demand Forecaster](https://github.com/nevchr/bike-demand-forecaster)** · *Python, scikit-learn*  
